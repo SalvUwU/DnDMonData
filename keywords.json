@@ -1,0 +1,371 @@
+{
+  "Beak": [
+    [
+      "beak",
+      "beaks",
+      "bill",
+      "bills",
+      "beaked",
+      "billed",
+      "rostrum",
+      "rostra",
+      "rhamphotheca",
+      "rhamphothecae"
+    ], []
+  ],
+  "Bite": [
+    [
+      "bite",
+      "bites",
+      "biting",
+      "bitten",
+      "biter",
+      "biters",
+      "gnaw",
+      "gnaws",
+      "gnawing",
+      "nibble",
+      "nibbles",
+      "nibbling",
+      "snap",
+      "snaps",
+      "snapping"
+    ], []
+  ],
+  "Claw": [
+    [
+      "claw",
+      "claws",
+      "clawed",
+      "clawing",
+      "clawlike",
+      "ungual",
+      "ungues"
+    ], []
+  ],
+  "Fang": [
+    [
+      "fang",
+      "fangs",
+      "fanglike",
+      "canines",
+      "tusk",
+      "tusks",
+      "tusked"
+    ], []
+  ],
+  "Horn": [
+    [
+      "horn",
+      "horns",
+      "horned",
+      "hornlike",
+      "antler",
+      "antlers",
+      "antlered",
+      "horn-core",
+      "ossicone",
+      "ossicones"
+    ], []
+  ],
+  "Hoof": [
+    [
+      "hoof",
+      "hooves",
+      "hoofed",
+      "hooflike",
+      "ungulate"
+    ], []
+  ],
+  "Jaw": [
+    [
+      "jaw",
+      "jaws",
+      "jawed",
+      "jawbone",
+      "jawbones",
+      "mandible",
+      "mandibles",
+      "maxilla",
+      "maxillae"
+    ], []
+  ],
+  "Pincer": [
+    [
+      "pincer",
+      "pincers",
+      "pincer-like",
+      "chela",
+      "chelae",
+      "cheliped",
+      "chelipeds"
+    ], []
+  ],
+  "Spine": [
+    [
+      "spine",
+      "spines",
+      "spined",
+      "spiny",
+      "quill",
+      "quills",
+      "quilled",
+      "spike",
+      "spikes",
+      "spiky",
+      "thorn",
+      "thorns",
+      "thorny",
+      "barb",
+      "barbs",
+      "barbed"
+    ], []
+  ],
+  "Stinger": [
+    [
+      "stinger",
+      "stingers",
+      "sting",
+      "stings",
+      "stinging",
+      "sting-bearing"
+    ], []
+  ],
+  "Tail": [
+    [
+      "tail",
+      "tails",
+      "tailed",
+      "tail-like",
+      "tailbone",
+      "tailbones",
+      "caudal",
+      "cauda",
+      "caudae"
+    ], []
+  ],
+  "Talon": [
+    [
+      "talon",
+      "talons",
+      "taloned",
+      "talon-like",
+      "raptorial"
+    ], []
+  ],
+  "Tooth": [
+    [
+      "tooth",
+      "teeth",
+      "toothed",
+      "toothlike",
+      "tooth-like",
+      "dentition",
+      "dental",
+      "incisor",
+      "incisors",
+      "premolar",
+      "premolars",
+      "molar",
+      "molars",
+      "denture",
+      "dentures"
+    ], []
+  ],
+  "Tentacle": [
+    [
+      "tentacle",
+      "tentacles",
+      "tentacled",
+      "tentacular",
+      "tentacle-like",
+      "feelers",
+      "feeler",
+      "appendage",
+      "appendages"
+    ], []
+  ],
+  "Tongue": [
+    [
+      "tongue",
+      "tongues",
+      "tongued",
+      "tongue-like",
+      "lingual"
+    ], []
+  ],
+  "Wing": [
+    [
+      "wing",
+      "wings",
+      "winged",
+      "winglike",
+      "wing-like",
+      "pinion",
+      "pinions",
+      "flying",
+      "flight",
+      "feather",
+      "feathers"
+    ], []
+  ],
+  "Web": [
+    [
+      "web",
+      "webs",
+      "webbing",
+      "webbed",
+      "web-like",
+      "spiderweb",
+      "spiderwebs",
+      "silk"
+    ], []
+  ],
+  "Aberration": [
+    [
+      "aberration",
+      "aberrations",
+      "mutant",
+      "mutants",
+      "mutation"
+    ], []
+  ],
+  "Beast": [
+    [
+      "beat",
+      "beasts",
+      "beastly"
+    ], []
+  ],
+  "Celestial": [
+    [
+      "celestial",
+      "celestials",
+      "starry",
+      "universe",
+      "space"
+    ], []
+  ],
+  "Construct": [
+    [
+      "construct",
+      "construcs",
+      "robot",
+      "robots",
+      "clanker",
+      "clankers"
+    ], []
+  ],
+  "Dragon": [
+    [
+      "dragon",
+      "dragons",
+      "draconic",
+      "drake"
+    ], []
+  ],
+  "Elemental": [
+    [
+      "elemental"
+    ], []
+  ],
+  "Fey": [
+    [
+      "fey",
+      "fairy",
+      "elf",
+      "elves",
+      "elven"
+    ], []
+  ],
+  "Fiend": [
+    [
+      "fiend",
+      "fiends",
+      "demon",
+      "demons",
+      "demonic"
+    ], []
+  ],
+  "Giant": [
+    [
+      "giant",
+      "giants"
+    ], []
+  ],
+  "Humanoid": [
+    [
+      "humanoid",
+      "human",
+      "person"
+    ], []
+  ],
+  "Monstrosity": [
+    [
+      "monstrosity",
+      "monster",
+      "monsters"
+    ], []
+  ],
+  "Ooze": [
+    [
+      "ooze",
+      "slime",
+      "squishy"
+    ], []
+  ],
+  "Plant": [
+    [
+      "plant",
+      "tree",
+      "leaf",
+      "leaves",
+      "bush",
+      "bushes"
+    ], []
+  ],
+  "Undead": [
+    [
+      "undead",
+      "undying",
+      "non-living",
+      "zombie",
+      "zombies"
+    ], [
+      "non living"
+    ]
+  ],
+  "AnyAlignment": [
+    [
+      "unaligned"
+    ], [
+      "no alignment",
+      "any alignment",
+      "unknown alignment"
+    ]
+  ],
+  "ChaoticAlignment": [
+    [
+      "chaos",
+      "chaotic"
+    ], []
+  ],
+  "LawfulAlignment": [
+    [
+      "lawful"
+    ], []
+  ],
+  "EvilAlignment": [
+    [
+      "evil",
+      "devilish"
+    ], []
+  ],
+  "GoodAlignment": [
+    [
+      "good",
+      "generous",
+      "magnanimous"
+    ], []
+  ]
+}
